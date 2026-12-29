@@ -18,6 +18,11 @@ const routes = [
       { path: '/products', component: () => import('../pages/Products.vue') },   // Catálogo
       { path: '/product/:id', component: () => import('../pages/ProductDetail.vue') }, // Detalle de producto
       { path: '/cart', component: () => import('../pages/Cart.vue') },           // Carrito
+      {
+        path: '/orders',
+        component: () => import('../pages/MyOrders.vue'),
+        meta: { requiresAuth: true }
+      },
       { 
         path: '/profile', 
         component: () => import('../pages/Profile.vue'), 
