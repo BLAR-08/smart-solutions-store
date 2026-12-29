@@ -50,7 +50,5 @@ src/
 
 ## Limitaciones conocidas
 
-- La página "Mis pedidos" todavía no tiene ruta, así que al confirmar una compra la pantalla queda
-  sin contenido.
 - El carrito se pierde al recargar la página.
 - La sesión es de demostración: no hay validación contra un servidor.
